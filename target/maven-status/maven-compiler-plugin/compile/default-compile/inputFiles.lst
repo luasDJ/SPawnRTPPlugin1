@@ -1,0 +1,6 @@
+/workspaces/SPawnRTPPlugin1/src/main/java/com/example/spawnplugin/SpawnPlugin.java
+/workspaces/SPawnRTPPlugin1/src/main/java/com/example/spawnplugin/listeners/OreDetectorListener.java
+/workspaces/SPawnRTPPlugin1/src/main/java/com/example/spawnplugin/managers/AlertManager.java
+/workspaces/SPawnRTPPlugin1/src/main/java/com/example/spawnplugin/commands/SpawnCommand.java
+/workspaces/SPawnRTPPlugin1/src/main/java/com/example/spawnplugin/commands/RtpCommand.java
+/workspaces/SPawnRTPPlugin1/src/main/java/com/example/spawnplugin/commands/OreAlertCommand.java

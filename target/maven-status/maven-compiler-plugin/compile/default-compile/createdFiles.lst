@@ -1,0 +1,7 @@
+com/example/spawnplugin/commands/OreAlertCommand.class
+com/example/spawnplugin/commands/RtpCommand.class
+com/example/spawnplugin/listeners/OreDetectorListener.class
+com/example/spawnplugin/commands/SpawnCommand.class
+com/example/spawnplugin/managers/AlertManager.class
+com/example/spawnplugin/SpawnPlugin.class
+com/example/spawnplugin/listeners/OreDetectorListener$1.class

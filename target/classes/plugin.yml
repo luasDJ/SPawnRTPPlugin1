@@ -1,0 +1,13 @@
+name: SpawnPlugin
+version: 1.0
+description: Spawn plugin with Ore Detection (XRay) for Paper 1.20
+main: com.example.spawnplugin.SpawnPlugin
+api-version: 1.20
+
+commands:
+  spawn:
+    description: Teleport to spawn location
+    usage: /spawn
+  orealerts:
+    description: Toggle ore mining alerts (OP only)
+    usage: /orealerts
